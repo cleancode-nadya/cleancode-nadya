@@ -28,10 +28,11 @@
 *   HTML, CSS (верстка шаблонов)
 *   PyCharm, Postman
 
-## 🚀 Мои ключевые проекты (посмотрите ниже 👇):
-*   **[django_crm](https://github.com/cleancode-nadya/django_crm)** — CRM-система на Django с личным кабинетом и админкой.
-*   **[movie_search_bot](https://github.com/cleancode-nadya/movie_search_bot)** — Telegram-бот для поиска фильмов через API.
-*   **[yandex_disk_sync](https://github.com/cleancode-nadya/yandex_disk_sync)** — Скрипт для синхронизации файлов с Яндекс.Диском.
+### 🚀 Мои ключевые проекты (посмотрите ниже 👇):
+
+* [movie_search_bot](https://github.com/cleancode-nadya/movie_search_bot) — Telegram-бот для поиска фильмов через API (Aiogram, Кинопоиск API).
+* [django_crm](https://github.com/cleancode-nadya/django_crm) — CRM-система на Django с личным кабинетом и админкой.
+* [yandex_disk_sync](https://github.com/cleancode-nadya/yandex_disk_sync) — Скрипт для синхронизации файлов с Яндекс.Диском.
 
 ## 📫 Как со мной связаться:
 *   Telegram: [@SNadezda74](https://t.me/SNadezda74)
